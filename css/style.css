@@ -1,0 +1,208 @@
+* {
+    box-sizing: border-box;   /* ⭐ Global Fix */
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f0f;
+    color: white;
+    overflow-x: hidden;   /* ⭐ Prevent horizontal scroll */
+}
+
+/* ✅ NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 40px;
+
+    background: rgba(0, 0, 0, 0.85);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    color: red;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: red;
+}
+
+/* ✅ HERO SECTION */
+.hero {
+    min-height: 100vh;
+
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('../images/gym.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-text h1 {
+    font-size: clamp(32px, 5vw, 60px);
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: clamp(14px, 2vw, 20px);
+    color: #ccc;
+}
+
+/* ✅ BUTTON */
+button {
+    background: red;
+    border: none;
+    padding: 14px 35px;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+/* ✅ SERVICES */
+.services {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: clamp(24px, 3vw, 36px);
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding-top: 30px;
+}
+
+.card {
+    background: #1b1b1b;
+    padding: 25px;
+    width: 280px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px red;
+}
+
+/* ✅ STATS */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 60px 20px;
+    background: black;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.stat h1 {
+    color: red;
+}
+
+/* ✅ PLANS */
+.plans {
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.plan-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding-top: 30px;
+}
+
+.plan {
+    background: #1b1b1b;
+    padding: 30px;
+    width: 260px;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid #333;
+}
+
+.plan:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px red;
+}
+
+.featured {
+    border: 2px solid red;
+}
+
+/* ✅ CONTACT */
+.contact {
+    padding: 120px 20px;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #222;
+    color: white;
+}
+
+/* ✅ CTA */
+.cta {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* ✅ FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    font-size: 14px;
+}
